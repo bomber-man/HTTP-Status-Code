@@ -1,7 +1,4 @@
-from pathlib import Path
-import pypandoc
 
-content = r"""# HTTP Status Codes: 60 Questions and Answers
 ## Beginner to Intermediate to Advanced
 
 **Audience:** Beginners, backend developers, frontend developers, QA engineers, API testers, and interview candidates  
